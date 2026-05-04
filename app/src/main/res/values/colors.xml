@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Theme colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="primary_green">#00BF63</color>
+    <color name="primary_green_dark">#008C4A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="stroke_color">#333333</color>
+    
+    <!-- Booking Legend -->
+    <color name="slot_available">#1E1E1E</color>
+    <color name="slot_booked">#333333</color>
+    <color name="text_booked">#666666</color>
+    
+    <color name="transparent">#00000000</color>
+    <color name="black_overlay_gradient_start">#00000000</color>
+    <color name="black_overlay_gradient_end">#E6000000</color>
+</resources>

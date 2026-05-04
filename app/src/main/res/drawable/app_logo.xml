@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Glow / Halo -->
+    <path
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:fillColor="#00BF63"
+        android:fillAlpha="0.15" />
+
+    <!-- Turf Base -->
+    <path
+        android:pathData="M24,84C24,84 34,44 54,44C74,44 84,84 84,84L24,84Z"
+        android:fillColor="#00BF63" />
+
+    <!-- Modern Minimalist Ball -->
+    <path
+        android:pathData="M54,40m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Subtle Shine -->
+    <path
+        android:pathData="M54,32 C49,32 46,36 46,40"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.4"
+        android:strokeLineCap="round" />
+</vector>
